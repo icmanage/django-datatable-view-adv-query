@@ -9,7 +9,7 @@ description = "This package is used in conjunction with the jQuery plugin (http:
 readme = "README.md"
 requires-python = ">=3.9"
 authors = [
-    { name = "ICManage", email = "steve@pivotal.energy" },
+    { name = "IC Manage", email = "sklass@icmanage.com" },
 ]
 keywords = [
     "django",
@@ -115,5 +115,5 @@ sort = "cover"
 [tool.bumper]
 exclude = [".idea", ".github", "demo_app"]
 version_files = ["datatableview_advanced_search/__init__.py"]
-repo = "pivotal-energy-solutions/datatableview-advanced-search"
+repo = "icmanage/django-datatable-view-adv-query"
 report = "out.json"
